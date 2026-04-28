@@ -1,0 +1,25 @@
+{
+  "name": "polla-breve",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "typecheck": "nuxi typecheck"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.10.1",
+    "@nuxtjs/supabase": "^1.4.0",
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "cookie-es": "^2.0.0",
+    "nuxt": "^3.16.2",
+    "pinia": "^3.0.3"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "typescript": "~5.8.2",
+    "vue-tsc": "^2.2.12"
+  }
+}
